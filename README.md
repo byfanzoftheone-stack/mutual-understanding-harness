@@ -42,7 +42,8 @@ Rules (with reasons) → answer key → sheet → sealed room → answers → hu
 - `test-conditions.js` — proves A is unchanged, B differs from A only by the rules, C cannot pass by itself, and replies and safety stops are read as `HARNESS.md` describes.
 - `rules/general.json` — the general rules, each with its reason.
 
-Scoring needs the private scenarios file, so only the maintainer scores.
+Scoring needs the private scenarios file (`code/harness/general-scenarios.json`), so only the maintainer scores.
+`test-general-harness.js` and `test-conditions.js` need that same file, so they stop with a "no such file" error in this public copy. What anyone can run here: `node --test code/commercial/test-commercial.js code/commercial/test-webhook.js`.
 Organizations can use `engine.js` with their own rules and their own scenarios.
 
 ## Commercial layer (`code/commercial/`)
